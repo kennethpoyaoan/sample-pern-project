@@ -1,0 +1,6 @@
+{
+  "buildCommand": "cd .. && pnpm install && pnpm --filter frontend build",
+  "outputDirectory": "dist",
+  "devCommand": "pnpm dev",
+  "installCommand": "pnpm install"
+}

@@ -1,0 +1,29 @@
+{
+  "name": "sample-pern-project",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PERN Stack Project with TypeScript, Drizzle ORM, and Zod",
+  "scripts": {
+    "dev": "concurrently \"pnpm --filter backend dev\" \"pnpm --filter frontend dev\"",
+    "dev:frontend": "pnpm --filter frontend dev",
+    "dev:backend": "pnpm --filter backend dev",
+    "build": "pnpm --filter frontend build && pnpm --filter backend build",
+    "build:frontend": "pnpm --filter frontend build",
+    "build:backend": "pnpm --filter backend build",
+    "db:generate": "pnpm --filter backend db:generate",
+    "db:migrate": "pnpm --filter backend db:migrate",
+    "db:studio": "pnpm --filter backend db:studio",
+    "db:push": "pnpm --filter backend db:push",
+    "lint": "pnpm --filter frontend lint && pnpm --filter backend lint",
+    "type-check": "pnpm --filter frontend type-check && pnpm --filter backend type-check",
+    "clean": "rm -rf frontend/dist backend/dist node_modules frontend/node_modules backend/node_modules"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "pnpm": ">=8.0.0"
+  },
+  "packageManager": "pnpm@9.15.0"
+}
